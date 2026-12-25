@@ -16,9 +16,11 @@ keeps your messages.
 
 1. Open the downloaded **P2P.apk** and allow your browser or file manager to **install unknown apps**.
 2. If Play Protect warns about an unknown app, tap **More details > Install anyway**.
-3. Open P2P, tap **Allow**, then allow each permission. If Bluetooth or Wi-Fi is off, tap **Turn on**
+3. "Can't open file"? You are in the second copy of the browser (Xiaomi **Dual apps**, the icon with a small
+   mark). It cannot install apps: open the link in the normal browser.
+4. Open P2P, tap **Allow**, then allow each permission. If Bluetooth or Wi-Fi is off, tap **Turn on**
    (Wi-Fi does not need to join any network).
-4. Open it on the other phone too. Both show the same 4-digit code: tap **Connect** on both.
+5. Open it on the other phone too. Both show the same 4-digit code: tap **Connect** on both.
    After that they connect by themselves. After updating from Zorp Talk, the code comes once more.
 
 ## Use
