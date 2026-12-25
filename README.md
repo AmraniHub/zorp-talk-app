@@ -1,34 +1,35 @@
-# Zorp Talk
+# P2P
 
-Phone to phone **without internet**: walkie-talkie, calls, messages, voice notes, songs and files,
-over **Bluetooth and Wi-Fi Direct**. Android 10 or newer, with Google Play services.
+(called Zorp Talk before version 2.0)
+
+Phone to phone **without internet**: walkie-talkie, calls, messages, voice messages, photos and files,
+over **Bluetooth and Wi-Fi**. Android 10 or newer, with Google Play services.
 
 ## Download
 
-**[Download ZorpTalk.apk](https://github.com/AmraniHub/zorp-talk-app/releases/latest/download/ZorpTalk.apk)** (20 MB)
+**[Download P2P.apk](https://github.com/AmraniHub/zorp-talk-app/releases/latest/download/P2P.apk)** (20 MB)
 
-The link always gives the newest version. Install it on **both** phones.
+The link always gives the newest version. Install it on **both** phones. It installs over Zorp Talk and
+keeps your messages.
 
 ## Install
 
-1. Open the downloaded **ZorpTalk.apk** and allow your browser or file manager to **install unknown apps**.
+1. Open the downloaded **P2P.apk** and allow your browser or file manager to **install unknown apps**.
 2. If Play Protect warns about an unknown app, tap **More details > Install anyway**.
-3. Open Zorp Talk and tap **Allow** for each permission. Turn on Bluetooth and Wi-Fi when it asks
+3. Open P2P, tap **Allow**, then allow each permission. If Bluetooth or Wi-Fi is off, tap **Turn on**
    (Wi-Fi does not need to join any network).
-4. Open it on the other phone too. They find each other: the first time both show the same code,
-   tap **Connect** on both. After that they connect by themselves.
+4. Open it on the other phone too. Both show the same 4-digit code: tap **Connect** on both.
+   After that they connect by themselves. After updating from Zorp Talk, the code comes once more.
 
 ## Use
 
-- **Hold the big button to talk**, let go to finish. It plays out loud on the other phone right away.
-- **Phone button**: a live two-way call.
-- **Messages**, **voice messages** (hold the wave button), and **files, songs, photos** (clip button,
-  or share to Zorp Talk from any app).
+- **Hold the yellow button to talk**, let go to finish. It plays out loud on the other phone right away.
+- **Phone button**: a live two-way call, with mute and speaker.
+- **Wave button**: hold to record a voice message.
+- **Plus button**: photos, videos or any files. Or share to P2P from any app.
+- **The other phone is away?** Write, record or add files anyway. They go out by themselves when the
+  phones meet.
 
-**Range:** about 100 m in the open over Wi-Fi Direct, 10 to 30 m over Bluetooth, less through walls.
+**Range:** about 100 m in the open over Wi-Fi, 10 to 30 m over Bluetooth, less through walls.
 
-**New in 1.1:** a much clearer voice (cleaned, louder, compressed so it stays smooth over Bluetooth)
-and a louder speaker. Settings > **Test my voice** lets you hear yourself as the other phone does.
-Update **both** phones to 1.1 for the new sound.
-
-On Xiaomi phones, allow **Autostart** and set Battery to **No restrictions** for Zorp Talk.
+On Xiaomi phones, allow **Autostart** and set Battery to **No restrictions** for P2P.
